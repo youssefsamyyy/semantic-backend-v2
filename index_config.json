@@ -1,0 +1,20 @@
+{
+  "project_id": "al-qahera-news",
+  "region": "us-central1",
+  "video_bucket_name": "aqn_archive",
+  "video_prefix": "videos/",
+  "reference_prefix": "reference_people/",
+  "reference_collection": "visual_reference_people",
+  "visual_person_collection": "visual_person_moments_verified",
+  "review_collection": "visual_review_queue",
+  "indexing_status_collection": "video_face_indexing_status",
+  "face_model_name": "ArcFace",
+  "face_detector_backend": "retinaface",
+  "frame_sample_seconds": 1.0,
+  "match_threshold": 0.68,
+  "high_confidence_threshold": 0.80,
+  "review_threshold": 0.62,
+  "min_consecutive_hits": 2,
+  "moment_gap_seconds": 2.0,
+  "public_or_approved_people_only": true
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "person_id": "donald_trump",
+    "person_name": "Donald Trump",
+    "aliases": ["Donald Trump", "Trump", "دونالد ترامب", "ترامب"],
+    "reference_gcs_prefix": "reference_people/donald_trump/",
+    "allowed_use": "public_figure_news_archive"
+  },
+  {
+    "person_id": "abdel_fattah_el_sisi",
+    "person_name": "Abdel Fattah El-Sisi",
+    "aliases": ["Abdel Fattah El-Sisi", "El-Sisi", "Sisi", "السيسي", "عبد الفتاح السيسي", "الرئيس السيسي"],
+    "reference_gcs_prefix": "reference_people/abdel_fattah_el_sisi/",
+    "allowed_use": "public_figure_news_archive"
+  }
+]
